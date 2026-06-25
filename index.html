@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern, responsive landing page showcasing professional services and portfolio." />
+  <title>Modern Landing Page | Professional Services</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-text">Brand</span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to Our Creative Studio</h1>
+        <p class="hero-subtitle">
+          We design and develop exceptional digital experiences that help businesses grow and succeed
+        </p>
+        <a href="#contact" class="cta-button">Get Started Today</a>
+      </div>
+      <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <div class="about-grid">
+          <div class="about-text reveal-on-scroll">
+            <h3>Who We Are</h3>
+            <p>
+              We are a team of creative professionals dedicated to delivering outstanding digital solutions. 
+              With years of experience in design and development, we help businesses transform their ideas into 
+              reality.
+            </p>
+            <p>
+              Our approach combines strategic thinking with cutting-edge technology to create solutions that 
+              not only look beautiful but also drive results.
+            </p>
+          </div>
+          <div class="about-features reveal-on-scroll">
+            <div class="feature-item">
+              <div class="feature-icon">💡</div>
+              <h4>Innovation</h4>
+              <p>Bringing fresh ideas to every project</p>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">⚡</div>
+              <h4>Performance</h4>
+              <p>Fast, efficient, and optimized solutions</p>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🎯</div>
+              <h4>Quality</h4>
+              <p>Attention to detail in every aspect</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">🎨</div>
+            <h3>Web Design</h3>
+            <p>
+              Create stunning, modern websites that capture your brand's essence and engage your audience 
+              effectively.
+            </p>
+          </div>
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>
+              Build robust, scalable web applications using the latest technologies and best practices 
+              in development.
+            </p>
+          </div>
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">📱</div>
+            <h3>Mobile Solutions</h3>
+            <p>
+              Develop responsive mobile applications that provide seamless experiences across all devices 
+              and platforms.
+            </p>
+          </div>
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">📊</div>
+            <h3>Analytics</h3>
+            <p>
+              Gain valuable insights into your business performance with data-driven analytics and reporting 
+              solutions.
+            </p>
+          </div>
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">🔒</div>
+            <h3>Security</h3>
+            <p>
+              Protect your digital assets with comprehensive security solutions and best-practice implementations 
+              for your business.
+            </p>
+          </div>
+          <div class="service-card reveal-on-scroll">
+            <div class="service-icon">🚀</div>
+            <h3>Optimization</h3>
+            <p>
+              Improve your online presence with SEO optimization, performance tuning, and conversion rate 
+              optimization services.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section section">
+      <div class="container">
+        <h2 class="section-title">Our Portfolio</h2>
+        <div class="portfolio-grid">
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="portfolio-info">
+              <h3>E-Commerce Platform</h3>
+              <p>A complete e-commerce solution with modern design and excellent user experience.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+            <div class="portfolio-info">
+              <h3>Mobile App Design</h3>
+              <p>Beautiful mobile application interface design for iOS and Android platforms.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+            <div class="portfolio-info">
+              <h3>Dashboard System</h3>
+              <p>Comprehensive analytics dashboard with real-time data visualization and reporting.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+            <div class="portfolio-info">
+              <h3>Brand Redesign</h3>
+              <p>Complete brand identity redesign and website modernization for enterprise client.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+            <div class="portfolio-info">
+              <h3>SaaS Application</h3>
+              <p>Software as a Service platform with advanced features and intuitive interface.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-on-scroll">
+            <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+            <div class="portfolio-info">
+              <h3>Blog Platform</h3>
+              <p>Content management system designed for bloggers and publishers with great UX.</p>
+              <a href="#" class="portfolio-link">View Project →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+          <div class="contact-info reveal-on-scroll">
+            <h3>Contact Information</h3>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <h4>Address</h4>
+                <p>123 Business Street, City, State 12345</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:info@example.com">info@example.com</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📱</span>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal-on-scroll" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-button">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>About</h4>
+          <p>We create beautiful and functional digital experiences for businesses worldwide.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Modern Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
