@@ -27,4 +27,4 @@ This project is a responsive landing page for a creative studio or professional 
 3. Test the responsive menu and contact form interactions.
 
 ## Purpose
-This task demonstrates front-end skills for building a polished marketing landing page with responsive design and interactive UI behavior.
+This task demonstrates the front-end skills for a demo website by building a polished marketing landing page with responsive design and interactive UI behavior.
