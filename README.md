@@ -14,7 +14,7 @@ This project is a responsive landing page for a creative studio or professional 
 ## Tech Stack
 - HTML5
 - CSS3
-- Vanilla JavaScript
+- JavaScript
 
 ## Project Structure
 - `index.html` - page structure and content
